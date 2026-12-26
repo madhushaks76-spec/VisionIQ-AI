@@ -1,0 +1,27 @@
+# VISIONIQ AI
+
+## Real-Time Intelligent Vision and Prediction System
+
+VISIONIQ AI is an AI and Machine Learning based computer vision project that analyzes live camera input.
+
+### Features
+- Real-time face detection
+- Approximate age group estimation
+- Human detection
+- Object detection
+- Object counting
+- Live prediction
+
+### Technologies
+- Python
+- OpenCV
+- YOLO
+- Machine Learning
+- Streamlit
+
+### Project Goal
+To develop an intelligent vision system that detects
+humans and objects and provides real-time predictions.
+
+### Developer
+Madhusha K S
