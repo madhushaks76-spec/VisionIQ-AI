@@ -221,3 +221,14 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+.venv/
+.venv312/
+.mivolo_env/
+MiVOLO/
+__pycache__/
+*.pyc
+*.pt
+*.pth
+*.pth.tar
+
+src/models/age_model/
